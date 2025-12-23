@@ -19,7 +19,15 @@
 **Added**
 - Function of Rider Details and Spacing of Containers
 
-# v25 - Removed comment in RemoveItem
+# v25 - Modified Cart Controller and Cart Service
 **Deleted**
 - Comment in the `RemoveItem` method in `CartService`
 
+# v24 - Removed comment in RemoveItem
+**Added**
+- Added `cartItemID` , `userID` , `quantityToRemove` in RemoveItem in Cart API for a much more flexible control in removing quantities of the items in the cart of the user.
+
+**Changes**
+- Changed the parameter structure of the `RemoveItemFromCart` by adding `[FromRoute]` by defining the URL and `[FromQuery]` for optional querying, this will help for writing the URL for Frontend and other services if using this API.
+- Changed the `RemoveItemFromCart` method in `CartService` because it previously deletes the `Item` in the `Cart` entirely which is not flexible and dynamic, so a few logic is added by removing quantities based on a parameter and if the quantity of the item that is being reduced becomes 0 or below, it will be removed from the `Cart`.
+- Added recalculation of subtotal in cart because last update, when the item is removed from the cart, the subtotal never updates or recalculates.
