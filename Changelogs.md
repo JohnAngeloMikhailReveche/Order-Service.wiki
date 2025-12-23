@@ -1,3 +1,8 @@
+# v30 - Added a OrderFeedbackService for the Feedback System
+**Added**
+- `Order Feedback Service` for the Order Feedback System.
+- Added the `CreateFeedback` , `ViewUnread` , `MarkUnread` methods which will be used through exposing an API Endpoint.
+
 # v28 - Added the Order Feedback Model to the EFCore
 **Added**
 - Model for OrderFeedback Table
