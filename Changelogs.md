@@ -1,4 +1,4 @@
-# v31 Added the OrderFeedbackController
+# v31 - Added the OrderFeedbackController
 **Added**
 - OrderFeedbackController is now active, it consists of the following API endpoints: `POST feedback` , `GET admin/feedback/unread` , `PUT feedbackID/read` for `feedback`.
 
